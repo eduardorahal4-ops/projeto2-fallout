@@ -1,5 +1,8 @@
 package org.example.falloutapi.service;
 
+
+import org.example.falloutapi.model.Personagem;
+import org.example.falloutapi.repository.PersonagemRepository;
 import org.example.falloutapi.model.Personagem;
 import org.example.falloutapi.repository.PersonagemRepository;
 import org.springframework.stereotype.Service;

@@ -1,5 +1,8 @@
 package org.example.falloutapi.service;
 
+
+import org.example.falloutapi.model.Faccao;
+import org.example.falloutapi.repository.FaccaoRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

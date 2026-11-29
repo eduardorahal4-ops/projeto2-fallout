@@ -9,11 +9,11 @@ import lombok.NoArgsConstructor;
 import java.util.List;
 
 @Entity
-@Table(name = "tb_missao")
+@Table(name = "tb_faccao")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Missao {
+public class Faccao {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -21,10 +21,9 @@ public class Missao {
 
     private String nome;
     private String descricao;
-    private String dificuldade;
-    private Integer recompensaCaps;
+    private String ideologia;
 
-    @OneToMany(mappedBy = "missao")
+    @OneToMany(mappedBy = "faccao")
     @JsonIgnore
     private List<Personagem> personagens;
 }

@@ -1,5 +1,8 @@
 package org.example.falloutapi.controller;
 
+
+import org.example.falloutapi.model.Faccao;
+import org.example.falloutapi.service.FaccaoService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

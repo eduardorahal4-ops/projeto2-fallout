@@ -1,5 +1,8 @@
 package org.example.falloutapi.service;
 
+
+import org.example.falloutapi.model.Missao;
+import org.example.falloutapi.repository.MissaoRepository;
 import org.example.falloutapi.model.Missao;
 import org.example.falloutapi.repository.MissaoRepository;
 import org.springframework.stereotype.Service;

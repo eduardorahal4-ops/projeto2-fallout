@@ -1,13 +1,13 @@
-spring.application.name=FalloutAPI
+package org.example.falloutapi;
 
-spring.datasource.url=jdbc:mysql://localhost:3306/fallout_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
-spring.datasource.username=root
-spring.datasource.password=buceta88@
-spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-spring.jpa.hibernate.ddl-auto=update
-spring.jpa.show-sql=true
-spring.jpa.properties.hibernate.format_sql=true
-spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+@SpringBootApplication
+public class FalloutApiApplication {
 
-server.port=8080
+    public static void main(String[] args) {
+        SpringApplication.run(FalloutApiApplication.class, args);
+    }
+
+}
